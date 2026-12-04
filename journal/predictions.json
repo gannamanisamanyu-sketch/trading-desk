@@ -20,7 +20,7 @@
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
     "status": "scored",
-    "lesson": "",
+    "lesson": "Incorrect but marginal: XLE -0.28% vs SPY, relative +0.6pp over 5 days after it had already fallen hard on the Iran-talks oil drop. When much of the move has already happened, an underperformance call has little edge left. Low confidence was appropriate (n=1).",
     "ticker": "XLE",
     "asset": "XLE",
     "statement": "XLE underperforms SPY over the next 5 trading days",
@@ -65,7 +65,7 @@
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
     "status": "scored",
-    "lesson": "",
+    "lesson": "Correct but not useful: XLV beat SPY by only +0.11pp while falling -4.6% in absolute terms. Relative-strength calls in a falling tape can be right and still lose money; pair them with an absolute-return view (n=1).",
     "ticker": "XLV",
     "asset": "XLV",
     "statement": "XLV outperforms SPY over the next 10 trading days",
@@ -109,8 +109,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "status": "pending",
-    "lesson": "",
+    "status": "scored",
+    "lesson": "Correct: the beat was large (+165k vs 65k). Resolved 4 weeks late because no session ran; event predictions need a same-day resolve step (n=1).",
     "ticker": null,
     "asset": "October payrolls",
     "statement": "October nonfarm payrolls come in above the 65,000 FactSet consensus",
@@ -119,6 +119,11 @@
     "horizon_days": null,
     "due": "2026-11-06",
     "magnitude": null,
-    "start_price": null
+    "start_price": null,
+    "correct": true,
+    "actual_result": "October nonfarm payrolls +165,000 (BLS Employment Situation, released 2026-11-06); unemployment 4.1%; Aug+Sep revised up a combined 84,000",
+    "actual_magnitude": null,
+    "resolution_source": "BLS Employment Situation, Oct 2026, released 2026-11-06 08:30 ET: https://www.bls.gov/news.release/empsit.nr0.htm ; Fox Business 2026-11-06 (LSEG consensus 65k)",
+    "scored_on": "2026-12-03"
   }
 ]

@@ -146,8 +146,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: earnings fell inside the holding window, a binary gap risk the stop can't control. Hypothetical -1.00R.",
+    "lesson": "Earnings inside the window is a valid rejection reason. The -1R confirms but does not prove it (n=6 earnings-risk rejections, all -1R; INSUFFICIENT)."
   },
   {
     "id": 6,
@@ -176,8 +176,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: earnings fell inside the holding window, a binary gap risk the stop can't control. Hypothetical -1.00R.",
+    "lesson": "Earnings inside the window is a valid rejection reason. The -1R confirms but does not prove it (n=6 earnings-risk rejections, all -1R; INSUFFICIENT)."
   },
   {
     "id": 7,
@@ -206,8 +206,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: earnings fell inside the holding window, a binary gap risk the stop can't control. Hypothetical -1.00R.",
+    "lesson": "Earnings inside the window is a valid rejection reason. The -1R confirms but does not prove it (n=6 earnings-risk rejections, all -1R; INSUFFICIENT)."
   },
   {
     "id": 8,
@@ -236,8 +236,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: earnings fell inside the holding window, a binary gap risk the stop can't control. Hypothetical -1.00R.",
+    "lesson": "Earnings inside the window is a valid rejection reason. The -1R confirms but does not prove it (n=6 earnings-risk rejections, all -1R; INSUFFICIENT)."
   },
   {
     "id": 9,
@@ -266,8 +266,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: the name was extended (about +8-11% above the 20-day, RSI 73-77) after a one-day pop. Chasing breaks the entry rules. Stopped out within 1-2 sessions (hypothetical -1.00R).",
+    "lesson": "Extended post-spike entries reverted fast here (5 of 5 stopped within 2 sessions on Nov 5-6). That is one day and one sector cluster, so it counts once: OBSERVATION only."
   },
   {
     "id": 10,
@@ -296,8 +296,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: the name was extended (about +8-11% above the 20-day, RSI 73-77) after a one-day pop. Chasing breaks the entry rules. Stopped out within 1-2 sessions (hypothetical -1.00R).",
+    "lesson": "Extended post-spike entries reverted fast here (5 of 5 stopped within 2 sessions on Nov 5-6). That is one day and one sector cluster, so it counts once: OBSERVATION only."
   },
   {
     "id": 11,
@@ -326,8 +326,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: the name was extended (about +8-11% above the 20-day, RSI 73-77) after a one-day pop. Chasing breaks the entry rules. Stopped out within 1-2 sessions (hypothetical -1.00R).",
+    "lesson": "Extended post-spike entries reverted fast here (5 of 5 stopped within 2 sessions on Nov 5-6). That is one day and one sector cluster, so it counts once: OBSERVATION only."
   },
   {
     "id": 12,
@@ -356,8 +356,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: the name was extended (about +8-11% above the 20-day, RSI 73-77) after a one-day pop. Chasing breaks the entry rules. Stopped out within 1-2 sessions (hypothetical -1.00R).",
+    "lesson": "Extended post-spike entries reverted fast here (5 of 5 stopped within 2 sessions on Nov 5-6). That is one day and one sector cluster, so it counts once: OBSERVATION only."
   },
   {
     "id": 13,
@@ -386,8 +386,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: the name was extended (about +8-11% above the 20-day, RSI 73-77) after a one-day pop. Chasing breaks the entry rules. Stopped out within 1-2 sessions (hypothetical -1.00R).",
+    "lesson": "Extended post-spike entries reverted fast here (5 of 5 stopped within 2 sessions on Nov 5-6). That is one day and one sector cluster, so it counts once: OBSERVATION only."
   },
   {
     "id": 14,
@@ -446,8 +446,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: earnings fell inside the holding window, a binary gap risk the stop can't control. Hypothetical -1.00R.",
+    "lesson": "Earnings inside the window is a valid rejection reason. The -1R confirms but does not prove it (n=6 earnings-risk rejections, all -1R; INSUFFICIENT)."
   },
   {
     "id": 16,
@@ -476,8 +476,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: earnings fell inside the holding window, a binary gap risk the stop can't control. Hypothetical -1.00R.",
+    "lesson": "Earnings inside the window is a valid rejection reason. The -1R confirms but does not prove it (n=6 earnings-risk rejections, all -1R; INSUFFICIENT)."
   },
   {
     "id": 17,
@@ -626,7 +626,7 @@
     "regime_risk": "RISK-OFF",
     "regime_rule": "PANIC / RISK-OFF",
     "regime_source": "2026-11-19 18:14 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: shorting a 55-day breakdown after a -10.6% Nasdaq month in a PANIC regime was chasing, and breakdown shorts had negative backtest evidence. SPY fell -3.6% the next day, then recovered; GOOGL hit the stop on Nov 30 (hypothetical -1.00R).",
+    "lesson": "Late breakdown shorts in a capitulation-type regime ran into the snapback. Forward breakdown signals: n=7, all -1R (INSUFFICIENT); experiment X1 keeps collecting."
   }
 ]

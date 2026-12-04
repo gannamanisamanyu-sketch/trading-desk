@@ -82,5 +82,26 @@
     "event_id": null,
     "source": "Nov 4 review",
     "system_version": "1.1"
+  },
+  {
+    "id": 5,
+    "date": "2026-12-03",
+    "recorded": "2026-12-03 23:40",
+    "subject": "Desk idle Nov 20 - Dec 2",
+    "error_type": "Execution deviated from plan",
+    "original_reasoning": "The Nov 19 HOLD CASH decision named a conditional re-entry trigger: SPY reclaims its 20-day and VIX term structure returns to contango.",
+    "what_happened": "No scan, report, review or GitHub Action commit from Nov 20 to Dec 2 (origin's last commit is 2026-11-19). VIX/VIX3M fell from 1.16 (Nov 20) to 0.97 (Nov 30) and 0.91 (Dec 2), so half the trigger was met, but nothing checked it. Four weekly reviews, the monthly review and P3's resolution fell overdue.",
+    "what_missed": "The re-entry trigger was never evaluated. The V/TMO/PG candidates moved toward targets while unmonitored (still open; no outcome yet).",
+    "root_cause": "Recurrence of E3: scheduled scans and the GitHub Action can stop silently, with no alert when they stop and no owner for checking conditional triggers.",
+    "severity": "medium",
+    "lesson": "A conditional trigger only works if something checks it. The first step of every session should be to confirm that the latest scan file exists and is dated today; if it doesn't, flag it on the dashboard.",
+    "proposed_correction": "",
+    "evidence": "journal/regime_history.csv (Nov 20 - Dec 2); git log origin/main; reports/ has nothing after 2026-11-19",
+    "status": "OBSERVATION",
+    "trade_id": null,
+    "prediction_id": null,
+    "event_id": null,
+    "source": "",
+    "system_version": "1.1"
   }
 ]
