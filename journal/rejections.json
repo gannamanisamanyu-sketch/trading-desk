@@ -116,8 +116,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process: shorting at RSI 23 after \u221231% in a month, in a BULL regime, with negative breakdown backtest evidence (n=47, \u22120.45R), was chasing. Resolved at the 20-day limit at a hypothetical \u22120.34R.",
+    "lesson": "Oversold breakdown shorts didn't pay here; outcome agrees with the rejection. Counts with X1 data, not as a separate pattern (n=1)."
   },
   {
     "id": 5,
@@ -416,8 +416,8 @@
     "regime_risk": "RISK-ON",
     "regime_rule": "BULL",
     "regime_source": "2026-11-04 20:30 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "Correct on process, wrong on outcome: on Nov 4 REGN reversed \u22124.4% from 991.73 on 1.8x volume, a valid 'confirmation missing' flag. Hypothetical +1.21R at the 20-day limit; the rejection cost about 1.2R.",
+    "lesson": "A heavy-volume reversal day did not mark a top here. One case doesn't make waiting wrong (CRM R2 and MRVL R1 support waiting). Technical-confirmation rejections: n=3, mixed (INSUFFICIENT)."
   },
   {
     "id": 15,
