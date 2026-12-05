@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 16:30 ET",
+ "generated": "2026-12-04 19:09 ET",
  "data_through": "2026-12-03",
  "system_version": "1.1",
  "version_check": {
@@ -3946,12 +3946,12 @@
   "oil_1m": -0.12207,
   "gold_1m": -0.04302,
   "iwm_vs_spy_1m": 0.0091,
-  "fed_funds": null,
+  "fed_funds": 3.89,
   "two_year": 4.86,
   "curve_10y2y": 0.21,
   "hy_spread": 3.48,
   "hy_1m": 0.05,
-  "fed_proxy_2y_minus_ff": NaN,
+  "fed_proxy_2y_minus_ff": 0.97,
   "leaders": "XLC,XBI,XLP",
   "laggards": "SMH,KRE,XLE",
   "trend_points": 0.0,
@@ -3959,7 +3959,7 @@
   "risk_points": 0,
   "risk": "Mixed",
   "volatility": "High Volatility",
-  "fed_signal": "on hold"
+  "fed_signal": "hikes priced"
  },
  "regime_counts": {
   "trend": {
@@ -7939,7 +7939,7 @@
     "hy_spread": 3.48,
     "dxy_1m": 0.03112,
     "leaders": "XLC,XBI,XLP",
-    "fed_signal": "on hold"
+    "fed_signal": "hikes priced"
    },
    "similar_days": [
     {

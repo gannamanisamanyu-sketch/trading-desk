@@ -103,5 +103,26 @@
     "event_id": null,
     "source": "",
     "system_version": "1.1"
+  },
+  {
+    "id": 6,
+    "date": "2026-12-04",
+    "recorded": "2026-12-04 20:16",
+    "subject": "Dec 4 pending entries (DG, ABBV, BIIB)",
+    "error_type": "Execution deviated from plan",
+    "original_reasoning": "Dec 4 plan (evening watchlist, 00:20 ET): log DG/ABBV/BIIB as paper trades only at a real price after 10:00 ET, if each trigger held and SPY was above its 200-day (~732).",
+    "what_happened": "No session ran after the open; no paper trade was logged and none was explicitly cancelled. Yahoo 30-min bars: SPY 732.37 at 10:00 ET vs a 200-day of ~732.17 (gate met by 0.03%), 730.07 at 10:30. DG 137.27 at 10:00 (trigger >= 134.00 met on price; VWAP not checked). ABBV 287.03 (>= 285.60 on price). BIIB 299.86 (below the 300 hold level, so cancelled by its own rule). Closes: DG 138.17, ABBV 289.55, BIIB 301.54, SPY 728.08.",
+    "what_missed": "Nobody owned the 10:00 ET checkpoint. The SPY gate was written as an approximate level (~732) only 1% below the prior close, so even a session would have faced an ambiguous call.",
+    "root_cause": "Third recurrence of E1/E3/E5: plans that depend on an at-the-open checkpoint have no executor in unattended operation; gate levels are not written as exact numbers with a time and data source.",
+    "severity": "medium",
+    "lesson": "A pending plan needs an owner and an exact, mechanically checkable gate (level, time, data source). If no one will be at the screen after 10:00 ET, the plan should say so and default to CANCEL. Never backfill: the missed DG/ABBV entries get no credit or blame.",
+    "proposed_correction": "",
+    "evidence": "reports/2026-12-03_evening_watchlist.md; journal/ledger.json (no trades Dec 4); yfinance 30m bars retrieved 2026-12-04 ~19:20 ET",
+    "status": "OBSERVATION",
+    "trade_id": null,
+    "prediction_id": null,
+    "event_id": null,
+    "source": "2026-12-04 self-critique",
+    "system_version": "1.1"
   }
 ]
