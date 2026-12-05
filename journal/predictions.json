@@ -159,7 +159,8 @@
     "start_price": 134.0,
     "start_time": "2026-12-03 19:59 ET",
     "bench_start": 738.21,
-    "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open"
+    "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open",
+    "mark_return": 0.00014928561538019025
   },
   {
     "id": 5,
@@ -194,7 +195,8 @@
     "start_price": 285.99,
     "start_time": "2026-12-03 19:34 ET",
     "bench_start": 738.21,
-    "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open"
+    "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open",
+    "mark_return": -0.0013636627031867743
   },
   {
     "id": 6,
@@ -229,6 +231,7 @@
     "start_price": 307.125,
     "start_time": "2026-12-03 18:37 ET",
     "bench_start": 738.21,
-    "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open"
+    "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open",
+    "mark_return": 0.00366300366300365
   }
 ]
