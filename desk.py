@@ -9,6 +9,9 @@
     python desk.py paper add-stock  NVDA LONG 10 185.20 178 205 --setup breakout --reason "..." --catalyst "..."
     python desk.py paper add-option NVDA LONG 1 --from-last-options --reason "..." --catalyst "..."
     python desk.py paper close 3 --price 4.10 --reason "manual"
+    python desk.py pending add DG LONG --entry 134 --stop 126.92 --target 153.95 --shares 33 --trigger-min 134 --trigger-max 138 --valid-from 2026-12-07 --expires 2026-12-08 --setup pullback --reason "..." --catalyst "..."
+    python desk.py pending check [--dry-run]    # record pending entries whose trigger holds now (after 10:00 ET)
+    python desk.py pending list | cancel --id 1 --reason "..."
     python desk.py obsidian                     # mirror trades, scans, news and stats into the Obsidian vault
     python desk.py context                      # memory briefing before recommending (exposure, history, evidence)
     python desk.py recall NVDA                  # every trade, prediction, event and signal for a ticker
@@ -227,6 +230,34 @@ def cmd_paper(a):
         paper.close_trade(book, t, a.price, a.reason)
         paper.save(book)
         print(f"Closed #{a.id}: P&L ${t['pnl']:,.2f} ({t['return_pct']:.1%})")
+
+
+def cmd_pending(a):
+    from desk import pending
+
+    if a.action == "add":
+        p = pending.add(a.ticker, a.direction, a.entry, a.stop, a.target, a.shares, a.trigger_min, a.trigger_max,
+                        a.valid_from, a.expires, a.setup, a.reason, a.catalyst, a.confidence, not a.no_vwap, a.spy_gate,
+                        a.not_before, a.strategy or "", a.catalyst_category or "", a.horizon_days, a.scorecard,
+                        a.prediction_ids or "", a.regime or "", a.notes or "")
+        print(f"Pending entry #{p['id']} recorded:", json.dumps({k: v for k, v in p.items() if k != "checks"}, indent=1))
+    elif a.action == "list":
+        items = pending.load()
+        if not items:
+            print("no pending entries")
+            return
+        cols = ["id", "created", "ticker", "direction", "trigger_min", "trigger_max", "stop", "target", "max_shares",
+                "spy_gate", "valid_from", "expires", "status"]
+        print(pd.DataFrame(items)[cols].to_string(index=False))
+        for p in items:
+            for c in p["checks"][-3:]:
+                print(f"  #{p['id']} {p['ticker']} {c['time']}: {c['result']}")
+    elif a.action == "cancel":
+        p = pending.cancel(a.id, a.reason or "cancelled")
+        print(f"Cancelled #{p['id']} {p['ticker']}")
+    elif a.action == "check":
+        print(f"pending check · {stamp()} · session {market_session()}" + (" · DRY RUN" if a.dry_run else ""))
+        print(*pending.check(dry_run=a.dry_run), sep="\n")
 
 
 def cmd_predict(a):
@@ -528,6 +559,15 @@ def main():
     p.add_argument("--from-last-options", action="store_true")
     p.add_argument("--strategy"); p.add_argument("--catalyst-category"); p.add_argument("--horizon-days", type=int)
     p.add_argument("--scorecard", type=int); p.add_argument("--event-ids"); p.add_argument("--prediction-ids")
+    p = sub.add_parser("pending"); p.add_argument("action", choices=["add", "list", "cancel", "check"]); p.add_argument("ticker", nargs="?")
+    p.add_argument("direction", nargs="?", default="LONG"); p.add_argument("--entry", type=float); p.add_argument("--stop", type=float)
+    p.add_argument("--target", type=float); p.add_argument("--shares", type=int); p.add_argument("--trigger-min", type=float)
+    p.add_argument("--trigger-max", type=float); p.add_argument("--valid-from"); p.add_argument("--expires")
+    p.add_argument("--spy-gate", type=float); p.add_argument("--no-vwap", action="store_true"); p.add_argument("--not-before", default="10:00")
+    p.add_argument("--setup"); p.add_argument("--reason"); p.add_argument("--catalyst"); p.add_argument("--confidence", default="low")
+    p.add_argument("--strategy"); p.add_argument("--catalyst-category"); p.add_argument("--horizon-days", type=int)
+    p.add_argument("--scorecard", type=int); p.add_argument("--prediction-ids"); p.add_argument("--regime"); p.add_argument("--notes")
+    p.add_argument("--id", type=int); p.add_argument("--dry-run", action="store_true")
     p = sub.add_parser("predict"); p.add_argument("action", choices=["add", "list", "score", "resolve", "update"]); p.add_argument("ticker", nargs="?")
     p.add_argument("--id", type=int); p.add_argument("--kind", default="price", choices=["price", "event"]); p.add_argument("--due")
     p.add_argument("--asset"); p.add_argument("--confidence-pct", type=float); p.add_argument("--supporting")
@@ -577,9 +617,9 @@ def main():
     {"scan": cmd_scan, "options": cmd_options, "size": cmd_size, "news": cmd_news, "quote": cmd_quote,
      "paper": cmd_paper, "obsidian": cmd_obsidian, "predict": cmd_predict, "event": cmd_event, "version": cmd_version,
      "learn": cmd_learn, "recall": cmd_recall, "context": cmd_context, "reject": cmd_reject, "error": cmd_error,
-     "experiment": cmd_experiment, "score": cmd_score, "regime": cmd_regime}[a.cmd](a)
+     "experiment": cmd_experiment, "score": cmd_score, "regime": cmd_regime, "pending": cmd_pending}[a.cmd](a)
     # keep the Obsidian vault current after anything that changes memory
-    if a.cmd in ("scan", "learn") or (a.cmd == "paper" and a.action in ("update", "add-stock", "add-option", "close")) or \
+    if a.cmd in ("scan", "learn") or (a.cmd == "pending" and a.action == "check" and not a.dry_run) or (a.cmd == "paper" and a.action in ("update", "add-stock", "add-option", "close")) or \
             (a.cmd in ("predict", "event", "version", "reject", "error", "experiment", "score") and
              a.action in ("add", "update", "score", "new", "resolve")):
         from desk import obsidian

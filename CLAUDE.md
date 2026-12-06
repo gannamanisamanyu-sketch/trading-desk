@@ -108,7 +108,12 @@ from the Action, you may reuse it (check its timestamp) instead of re-running it
 10. **Paper-log** the Top 3 (and the options trade of the day) **only at a real, timestamped price**:
     - stocks: `.venv/bin/python desk.py paper add-stock TICKER LONG QTY ENTRY STOP TARGET --setup S --regime R --confidence C --reason "…" --catalyst "…"`
     - options: run `desk.py options …` first, then `.venv/bin/python desk.py paper add-option TICKER --reason "…" --catalyst "…" --setup S --regime R`
-    - before the open (or if quotes are stale), log ideas as PENDING in the report and record them after the open.
+    - before the open (or if quotes are stale), record each idea as a **pending entry** with exact, checkable rules:
+      `desk.py pending add TICKER LONG --entry --stop --target --shares --trigger-min --trigger-max --spy-gate
+      --valid-from --expires --setup --strategy --scorecard N --prediction-ids N --reason --catalyst`.
+      The GitHub Action runs `desk.py pending check` at ~10:05 ET on weekdays: it records the paper trade at the live
+      (delayed, timestamped) price only if the trigger range, VWAP and SPY gate hold and R:R is still >= 2, sized by
+      the risk engine. It never backfills. `desk.py pending list` shows every check; `pending cancel --id N` withdraws one.
 
 ## Intraday update ("check the market", "anything changed?")
 Run `desk.py paper update` and `desk.py quote <holdings + SPY QQQ>`, search for breaking news since the last report,

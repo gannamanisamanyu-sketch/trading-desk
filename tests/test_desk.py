@@ -277,3 +277,68 @@ def test_experiment_filters_and_suggestion():
                        "risk": ["Mixed"] * 20 + ["Risk-On"] * 20})
     assert len(intelligence._filter(df, "setup_list=b;risk=Risk-On")) == 20
     assert len(intelligence._filter(df, "risk!=Risk-On")) == 20
+
+
+# ------------------------------------------------------------------ pending entries (auto-executor)
+def _pending_env(tmp_path, monkeypatch, prices):
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+
+    from desk import memory, pending
+
+    monkeypatch.setattr(paper, "LEDGER", tmp_path / "ledger.json")
+    monkeypatch.setattr(paper, "EQUITY", tmp_path / "equity.csv")
+    monkeypatch.setattr(pending, "PENDING", tmp_path / "pending.json")
+    monkeypatch.setattr(memory, "regime_tags", lambda *a, **k: {})
+    monkeypatch.setattr(memory, "current_version", lambda: "1.1")
+    now = datetime(2026, 12, 7, 10, 5, tzinfo=ZoneInfo("America/New_York"))   # a Monday
+    bar = pd.Timestamp(now) - pd.Timedelta(minutes=1)
+    monkeypatch.setattr(pending, "_intraday", lambda t: (*prices[t], bar))
+    return pending, now
+
+
+def _add(pending, **kw):
+    base = dict(ticker="AAA", direction="LONG", entry=100, stop=95, target=115, shares=40, trigger_min=100,
+                trigger_max=102, valid_from="2026-12-07", expires="2026-12-08", setup="pullback", reason="r",
+                catalyst="c", spy_gate=700)
+    base.update(kw)
+    return pending.add(**base)
+
+
+def test_pending_fills_at_live_price_and_respects_risk_engine(tmp_path, monkeypatch):
+    pending, now = _pending_env(tmp_path, monkeypatch, {"AAA": (101.0, 100.5), "SPY": (710.0, 709.0)})
+    _add(pending)
+    out = pending.check(now=now)
+    assert "FILLED" in out[0]
+    t = paper.load()["trades"][0]
+    assert t["entry_price"] == 101.0 and t["stop"] == 95 and t["target"] == 115
+    assert t["quantity"] == 40                      # planned cap (risk engine would allow 44 by the 15% cap)
+    assert t["risk"] <= 300 + 1e-9 and t["pending_id"] == 1
+    assert pending.load()[0]["status"] == "filled"
+    assert "no pending entries" in pending.check(now=now)[0]    # never fills twice
+
+
+def test_pending_does_not_fill_on_failed_gate_vwap_chase_or_rr(tmp_path, monkeypatch):
+    pending, now = _pending_env(tmp_path, monkeypatch, {"AAA": (101.0, 101.5), "SPY": (690.0, 700.0),
+                                                        "BBB": (106.0, 105.0)})
+    _add(pending)                                                          # below VWAP and SPY under gate
+    _add(pending, ticker="BBB", trigger_min=105, trigger_max=107, target=114, stop=101)     # in range, but R:R 8/5 = 1.6 < 2
+    out = pending.check(now=now)
+    assert "VWAP" in out[0] and "SPY" in out[0]
+    assert "reward/risk" in out[1]
+    assert paper.load()["trades"] == [] and all(p["status"] == "pending" for p in pending.load())
+
+
+def test_pending_waits_until_10_and_expires(tmp_path, monkeypatch):
+    pending, now = _pending_env(tmp_path, monkeypatch, {"AAA": (101.0, 100.5), "SPY": (710.0, 709.0)})
+    _add(pending)
+    assert "before 10:00" in pending.check(now=now.replace(hour=9, minute=40))[0]
+    assert "EXPIRED" in pending.check(now=now.replace(day=9))[0]
+    assert pending.load()[0]["status"] == "expired" and paper.load()["trades"] == []
+
+
+def test_pending_dry_run_records_nothing(tmp_path, monkeypatch):
+    pending, now = _pending_env(tmp_path, monkeypatch, {"AAA": (101.0, 100.5), "SPY": (710.0, 709.0)})
+    _add(pending)
+    assert "WOULD FILL" in pending.check(dry_run=True, now=now)[0]
+    assert paper.load()["trades"] == [] and pending.load()[0]["checks"] == []
