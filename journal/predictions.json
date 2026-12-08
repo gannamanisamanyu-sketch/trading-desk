@@ -160,7 +160,7 @@
     "start_time": "2026-12-03 19:59 ET",
     "bench_start": 738.21,
     "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open",
-    "mark_return": 0.0311193893204873
+    "mark_return": 0.041492519093983216
   },
   {
     "id": 5,
@@ -196,7 +196,7 @@
     "start_time": "2026-12-03 19:34 ET",
     "bench_start": 738.21,
     "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open",
-    "mark_return": 0.012447945008457362
+    "mark_return": 0.011818577982403156
   },
   {
     "id": 6,
@@ -232,6 +232,6 @@
     "start_time": "2026-12-03 18:37 ET",
     "bench_start": 738.21,
     "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open",
-    "mark_return": -0.01818475036248479
+    "mark_return": -0.03951163130850632
   }
 ]
