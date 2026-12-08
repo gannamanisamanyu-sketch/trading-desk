@@ -124,5 +124,26 @@
     "event_id": null,
     "source": "2026-12-04 self-critique",
     "system_version": "1.1"
+  },
+  {
+    "id": 7,
+    "date": "2026-12-07",
+    "recorded": "2026-12-07 23:24",
+    "subject": "Pending executor did not run (DG, ABBV, BIIB)",
+    "error_type": "Execution deviated from plan",
+    "original_reasoning": "Dec 5 plan moved execution to the GitHub Action (pending check at 14:05/15:05 UTC) so no live session was needed",
+    "what_happened": "No pending check was recorded on Dec 7 (checks: [] for P1-P3); the only Action commit was a scan at 01:38 UTC Dec 8. The 12:00 UTC scan and the 20:30 UTC update left no commits at their scheduled times either",
+    "what_missed": "Nobody verified that the newly added cron schedules actually fired on their first weekday",
+    "root_cause": "Unverified: GitHub scheduled workflows can be delayed or skipped, and the crons were added on Dec 5; run history not checked (gh CLI not installed locally)",
+    "severity": "low",
+    "lesson": "Automating a check doesn't remove the need to confirm the check ran. No cost today: at 10:05 ET SPY 723.15 < 732.42 gate, DG/ABBV above their trigger ceilings, BIIB below its floor, so every entry would have been skipped. 4th recurrence of the execution gap (E1, E3/E5, E6)",
+    "proposed_correction": "Proposal only: the end-of-day review checks pending.json for a check entry on every valid weekday and flags a missing one on the dashboard; Samanyu to check the Actions tab for the Dec 7 runs",
+    "evidence": "journal/pending.json; git log origin/main; Yahoo 5-min bars Dec 7 10:05 ET",
+    "status": "OBSERVATION",
+    "trade_id": null,
+    "prediction_id": null,
+    "event_id": null,
+    "source": "",
+    "system_version": "1.1"
   }
 ]

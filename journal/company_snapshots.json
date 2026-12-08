@@ -1991,5 +1991,51 @@
    "volume_vs_50d": 0.9953483049919901,
    "source": "Yahoo Finance daily bars"
   }
+ },
+ "SPOT": {
+  "fundamentals": {
+   "revenueGrowth": 0.163,
+   "earningsGrowth": -0.245,
+   "grossMargins": 0.33115003,
+   "operatingMargins": 0.14583,
+   "freeCashflow": 1424499968,
+   "totalCash": 7082999808,
+   "totalDebt": 452000000,
+   "debtToEquity": 5.171,
+   "trailingPE": 39.0,
+   "forwardPE": 37.200794,
+   "pegRatio": 0.35,
+   "priceToSalesTrailing12Months": 6.988521,
+   "recommendationMean": 1.69048,
+   "numberOfAnalystOpinions": 39,
+   "targetMeanPrice": 637.755,
+   "heldPercentInstitutions": 0.70237,
+   "heldPercentInsiders": 0.2346,
+   "shortPercentOfFloat": 0.0209,
+   "shortRatio": 1.8,
+   "marketCap": 131454074880,
+   "beta": 1.437,
+   "next_earnings": "2027-02-09",
+   "eps_estimate": 3.27871
+  },
+  "fundamentals_date": "2026-12-07",
+  "fundamentals_source": "Yahoo Finance (yfinance), retrieved 2026-12-07 22:42 ET",
+  "technical": {
+   "as_of": "2026-12-04",
+   "price": 630.52001953125,
+   "trend": "uptrend",
+   "vs_20d": 0.03497296190694299,
+   "vs_50d": 0.11352158804672108,
+   "vs_200d": 0.229908109034757,
+   "support_20d_low": 573.1290283203125,
+   "support_55d_low": 470.25,
+   "resistance_20d_high": 641.7930297851562,
+   "resistance_52w_high": 641.7930297851562,
+   "rsi14": 63.40677332533335,
+   "atr_pct": 0.031053900841742144,
+   "rs_3m_vs_spy": 0.22658277080754252,
+   "volume_vs_50d": 0.5893548007900451,
+   "source": "Yahoo Finance daily bars"
+  }
  }
 }

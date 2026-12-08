@@ -506,8 +506,8 @@
     "regime_risk": "RISK-OFF",
     "regime_rule": "PANIC / RISK-OFF",
     "regime_source": "2026-11-19 18:14 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "correct on process: on Nov 19 the rule regime was PANIC / RISK-OFF (score -6, VIX 28.4 inverted vs VIX3M 27.0, breadth 41%) and pullback longs had n=3 similar-day evidence (insufficient), so standing aside was a valid reading at the time. The +2.17R hypothetical (target Dec 4) is an outcome, not a process error. The real gap was execution: the conditional re-entry (SPY reclaims 20-day + VIX contango) was half met by Nov 30 and no session checked it (E5).",
+    "lesson": "A regime-conflict rejection is only as good as its re-entry trigger: V's win came after stress normalised in ~6 sessions. The Nov 19 regime-conflict longs (V +2.17R, PG +0.80R, TMO +0.55R open, HCA +0.12R open) are one date cluster, so they count once. Description only; no rule change."
   },
   {
     "id": 18,
@@ -596,8 +596,8 @@
     "regime_risk": "RISK-OFF",
     "regime_rule": "PANIC / RISK-OFF",
     "regime_source": "2026-11-19 18:14 ET",
-    "process_verdict": "",
-    "lesson": ""
+    "process_verdict": "correct on process: PG was an rs_leader signal, the setup with ESTABLISHED NEGATIVE backtest evidence in the 30 most similar days (n=56, -0.37R, 21% wins), in a PANIC regime, and its 177.32 target sat above the 174.78 analyst target. Reaching +0.80R (resolved Dec 4) is consistent with a 21% win rate and does not invalidate the reason.",
+    "lesson": "A negative-expectancy group still produces winners; one winner is not evidence against the group. Defensive staples did lead into Dec 4 (XLP +1.0% on a -1.5% SPY day), which is the same Nov 19 cluster as R17, so it counts once."
   },
   {
     "id": 21,
