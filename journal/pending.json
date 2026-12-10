@@ -26,8 +26,10 @@
     "catalyst": "Q3 beat, FY guide raised, $300M buyback (Dec 3)",
     "confidence": "low",
     "notes": "Closed 138.17 Dec 4: above trigger, needs a dip. SPY gate = 200-day 732.42 (exact, from Yahoo daily closes)",
-    "status": "pending",
-    "checks": []
+    "status": "expired",
+    "checks": [],
+    "closed_at": "2026-12-10 00:36",
+    "closed_note": "trigger never held before expiry"
   },
   {
     "id": 2,
@@ -56,8 +58,10 @@
     "catalyst": "Phase II bretisilocin data; new high Dec 1",
     "confidence": "low",
     "notes": "Closed 289.55 Dec 4: above trigger, needs a dip toward the 50-day",
-    "status": "pending",
-    "checks": []
+    "status": "expired",
+    "checks": [],
+    "closed_at": "2026-12-10 00:36",
+    "closed_note": "trigger never held before expiry"
   },
   {
     "id": 3,
@@ -86,7 +90,9 @@
     "catalyst": "Phase 3 litifilimab CLE win + FDA Breakthrough designation (Dec 3)",
     "confidence": "low",
     "notes": "Closed 301.54 Dec 4 (inside the trigger)",
-    "status": "pending",
-    "checks": []
+    "status": "expired",
+    "checks": [],
+    "closed_at": "2026-12-10 00:36",
+    "closed_note": "trigger never held before expiry"
   }
 ]
