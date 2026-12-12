@@ -5997,3 +5997,12 @@ date,ticker,direction,setups,entry_ref,stop,target,reward_risk,score,regime_rule
 2026-12-10,MMM,LONG,rs_leader,184.46,177.8694,197.6413,2.0,0.326,PANIC / RISK-OFF,Industrials,1.1
 2026-12-10,V,LONG,rs_leader,430.51,417.9284,455.6733,2.0,0.041,PANIC / RISK-OFF,Financials,1.1
 2026-12-10,MA,LONG,rs_leader,663.34,643.27,703.4801,2.0,0.03,PANIC / RISK-OFF,Financials,1.1
+2026-12-11,BIIB,LONG,rs_leader,301.84,285.995,333.5299,2.0,1.765,BEAR,Biotech,1.1
+2026-12-11,DIS,LONG,rs_leader,131.7,127.7424,139.6153,2.0,1.676,BEAR,Communication services,1.1
+2026-12-11,REGN,LONG,rs_leader,1041.1,999.1962,1124.9075,2.0,1.663,BEAR,Biotech,1.1
+2026-12-11,PG,LONG,rs_leader,173.06,168.9831,181.2138,2.0,1.651,BEAR,Consumer staples,1.1
+2026-12-11,MAR,LONG,rs_leader,417.82,404.7419,443.9762,2.0,1.607,BEAR,Consumer discretionary,1.1
+2026-12-11,AMGN,LONG,rs_leader,472.32,454.5575,507.8451,2.0,1.595,BEAR,Biotech,1.1
+2026-12-11,LLY,LONG,rs_leader,1374.86,1315.3429,1493.8941,2.0,1.499,BEAR,Healthcare,1.1
+2026-12-11,CMG,LONG,rs_leader,40.01,38.0867,43.8566,2.0,1.273,BEAR,Consumer discretionary,1.1
+2026-12-11,MA,LONG,rs_leader,661.33,641.5578,700.8744,2.0,0.632,BEAR,Financials,1.1
