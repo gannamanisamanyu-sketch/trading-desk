@@ -6019,3 +6019,10 @@ date,ticker,direction,setups,entry_ref,stop,target,reward_risk,score,regime_rule
 2026-12-15,PG,LONG,rs_leader,172.2,168.3367,179.9266,2.0,1.365,BEAR,Consumer staples,1.1
 2026-12-15,DIS,LONG,rs_leader,132.35,128.5701,139.9098,2.0,1.36,BEAR,Communication services,1.1
 2026-12-15,MA,LONG,rs_leader,649.6801,630.9614,687.1176,2.0,0.353,BEAR,Financials,1.1
+2026-12-16,BIIB,LONG,rs_leader,298.85,282.6992,331.1517,2.0,2.167,BEAR,Biotech,1.1
+2026-12-16,AMGN,LONG,rs_leader,466.84,449.1796,502.1608,2.0,2.066,BEAR,Biotech,1.1
+2026-12-16,REGN,LONG,rs_leader,1022.66,979.6674,1108.645,2.0,1.917,BEAR,Biotech,1.1
+2026-12-16,AMT,LONG,rs_leader,195.54,188.8485,208.9229,2.0,1.739,BEAR,Real estate,1.1
+2026-12-16,PG,LONG,rs_leader,172.78,168.5591,181.2218,2.0,1.642,BEAR,Consumer staples,1.1
+2026-12-16,PANW,LONG,rs_leader,455.02,417.6963,529.6674,2.0,1.43,BEAR,Software / AI apps,1.1
+2026-12-16,V,LONG,rs_leader,418.85,406.2445,444.061,2.0,0.647,BEAR,Financials,1.1
