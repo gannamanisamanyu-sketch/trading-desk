@@ -6026,3 +6026,12 @@ date,ticker,direction,setups,entry_ref,stop,target,reward_risk,score,regime_rule
 2026-12-16,PG,LONG,rs_leader,172.78,168.5591,181.2218,2.0,1.642,BEAR,Consumer staples,1.1
 2026-12-16,PANW,LONG,rs_leader,455.02,417.6963,529.6674,2.0,1.43,BEAR,Software / AI apps,1.1
 2026-12-16,V,LONG,rs_leader,418.85,406.2445,444.061,2.0,0.647,BEAR,Financials,1.1
+2026-12-17,BIIB,LONG,rs_leader,296.52,280.7342,328.0915,2.0,2.033,BEAR,Biotech,1.1
+2026-12-17,REGN,LONG,rs_leader,1023.72,981.8886,1107.3827,2.0,1.966,BEAR,Biotech,1.1
+2026-12-17,AMGN,LONG,rs_leader,471.95,454.3622,507.1257,2.0,1.947,BEAR,Biotech,1.1
+2026-12-17,DIS,LONG,rs_leader,126.37,122.1804,134.7491,2.0,1.779,BEAR,Communication services,1.1
+2026-12-17,PANW,LONG,rs_leader,465.99,429.708,538.554,2.0,1.562,BEAR,Software / AI apps,1.1
+2026-12-17,PG,LONG,rs_leader,171.9,167.7417,180.2166,2.0,1.313,BEAR,Consumer staples,1.1
+2026-12-17,WM,LONG,rs_leader,235.2,228.5806,248.4388,2.0,1.037,BEAR,Industrials,1.1
+2026-12-17,MA,LONG,rs_leader,645.77,626.1653,684.9795,2.0,0.614,BEAR,Financials,1.1
+2026-12-17,V,LONG,rs_leader,423.64,411.0903,448.7394,2.0,0.585,BEAR,Financials,1.1
