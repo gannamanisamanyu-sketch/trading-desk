@@ -146,7 +146,7 @@
     "regime_risk": "MIXED",
     "regime_rule": "NEUTRAL",
     "regime_source": "2026-12-04 00:14 ET",
-    "status": "pending",
+    "status": "scored",
     "lesson": "",
     "ticker": "DG",
     "asset": "DG",
@@ -160,7 +160,17 @@
     "start_time": "2026-12-03 19:59 ET",
     "bench_start": 738.21,
     "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open",
-    "mark_return": 0.04805971971198697
+    "mark_return": 0.04805971971198697,
+    "scored_on": "2026-12-18",
+    "end_price": 141.2100067138672,
+    "actual_return": 0.05380602025274017,
+    "benchmark_return": -0.014657056056626927,
+    "relative_return": 0.0684630763093671,
+    "correct": true,
+    "magnitude_met": true,
+    "magnitude_ratio": 1.369261526187342,
+    "days_to_target_move": 1,
+    "timing": "on time"
   },
   {
     "id": 5,
@@ -182,7 +192,7 @@
     "regime_risk": "MIXED",
     "regime_rule": "NEUTRAL",
     "regime_source": "2026-12-04 00:14 ET",
-    "status": "pending",
+    "status": "scored",
     "lesson": "",
     "ticker": "ABBV",
     "asset": "ABBV",
@@ -196,7 +206,17 @@
     "start_time": "2026-12-03 19:34 ET",
     "bench_start": 738.21,
     "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open",
-    "mark_return": -0.003881237515953373
+    "mark_return": -0.003881237515953373,
+    "scored_on": "2026-12-18",
+    "end_price": 285.1700134277344,
+    "actual_return": -0.0028671861682773025,
+    "benchmark_return": -0.014657056056626927,
+    "relative_return": 0.011789869888349624,
+    "correct": false,
+    "magnitude_met": false,
+    "magnitude_ratio": 0.2357973977669925,
+    "days_to_target_move": 4,
+    "timing": "early (moved, then faded by the horizon)"
   },
   {
     "id": 6,
@@ -218,7 +238,7 @@
     "regime_risk": "MIXED",
     "regime_rule": "NEUTRAL",
     "regime_source": "2026-12-04 00:14 ET",
-    "status": "pending",
+    "status": "scored",
     "lesson": "",
     "ticker": "BIIB",
     "asset": "BIIB",
@@ -232,6 +252,16 @@
     "start_time": "2026-12-03 18:37 ET",
     "bench_start": 738.21,
     "notes_fix": "magnitude entered as 5 (=500%) and corrected to 0.05 within minutes, before any market open",
-    "mark_return": -0.034529950301434686
+    "mark_return": -0.034529950301434686,
+    "scored_on": "2026-12-18",
+    "end_price": 298.739990234375,
+    "actual_return": -0.027301619098494045,
+    "benchmark_return": -0.014657056056626927,
+    "relative_return": -0.012644563041867118,
+    "correct": false,
+    "magnitude_met": false,
+    "magnitude_ratio": -0.25289126083734237,
+    "days_to_target_move": null,
+    "timing": "pending (needs one more horizon of data)"
   }
 ]
