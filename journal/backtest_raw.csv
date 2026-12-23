@@ -6055,3 +6055,14 @@ date,ticker,direction,setups,entry_ref,stop,target,reward_risk,score,regime_rule
 2026-12-21,PG,LONG,rs_leader,173.06,168.8978,181.3844,2.0,0.898,BEAR,Consumer staples,1.1
 2026-12-21,V,LONG,rs_leader,432.51,420.1783,457.1734,2.0,0.832,BEAR,Financials,1.1
 2026-12-21,MA,LONG,rs_leader,659.0,639.7087,697.5825,2.0,0.827,BEAR,Financials,1.1
+2026-12-22,DIS,LONG,rs_leader,132.15,127.9726,140.5048,2.0,1.804,BEAR,Communication services,1.1
+2026-12-22,SHOP,LONG,rs_leader,176.01,162.7819,202.4663,2.0,1.731,BEAR,Software / AI apps,1.1
+2026-12-22,SPOT,LONG,rs_leader,618.72,588.4604,679.2391,2.0,1.638,BEAR,Communication services,1.1
+2026-12-22,BIIB,LONG,rs_leader,298.19,283.7595,327.051,2.0,1.53,BEAR,Biotech,1.1
+2026-12-22,REGN,LONG,rs_leader,1032.1899,992.6432,1111.2835,2.0,1.478,BEAR,Biotech,1.1
+2026-12-22,PANW,LONG,rs_leader,492.88,456.764,565.112,2.0,1.44,BEAR,Software / AI apps,1.1
+2026-12-22,ABNB,LONG,rs_leader,184.61,176.2753,201.2795,2.0,1.397,BEAR,Consumer discretionary,1.1
+2026-12-22,AMT,LONG,rs_leader,200.66,194.5255,212.9289,2.0,1.381,BEAR,Real estate,1.1
+2026-12-22,UPS,LONG,rs_leader,113.19,109.2764,121.0172,2.0,1.166,BEAR,Industrials,1.1
+2026-12-22,CSCO,LONG,rs_leader,130.62,123.5597,144.7407,2.0,1.101,BEAR,Technology,1.1
+2026-12-22,PG,LONG,rs_leader,173.94,169.8673,182.0855,2.0,0.806,BEAR,Consumer staples,1.1
