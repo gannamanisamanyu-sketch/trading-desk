@@ -747,13 +747,7 @@
         }
       },
       "one_hour": {
-        "SPY": 0.004305943489555153,
-        "QQQ": 0.004320323038444318,
-        "COP": -0.004305450693705359,
-        "CVX": 0.007224773075907853,
-        "OXY": 0.003390910438201722,
-        "MPC": 0.02352068810431618,
-        "PSX": 0.022712855072346994
+        "note": "intraday data no longer available"
       },
       "verdict": "PROPORTIONATE by rule: -4.7% day 1, -8.5% after a month (2.3\u00d7 a typical day)"
     }
@@ -1200,8 +1194,7 @@
         }
       },
       "one_hour": {
-        "SPY": 0.0010850427218012104,
-        "QQQ": 0.0016123256620153015
+        "note": "intraday data no longer available"
       },
       "verdict": "UNDERREACTION by rule: -0.5% day 1 continued to -2.2% after a month (0.5\u00d7 a typical day)"
     }

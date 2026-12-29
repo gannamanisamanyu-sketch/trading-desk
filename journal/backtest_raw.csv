@@ -6089,3 +6089,14 @@ date,ticker,direction,setups,entry_ref,stop,target,reward_risk,score,regime_rule
 2026-12-24,V,LONG,rs_leader,447.41,435.8912,470.4477,2.0,2.866,BULL,Financials,1.1
 2026-12-24,MA,LONG,rs_leader,685.49,667.1481,722.1738,2.0,2.84,BULL,Financials,1.1
 2026-12-24,HCA,LONG,rs_leader,515.47,494.5744,557.2612,2.0,2.719,BULL,Healthcare,1.1
+2026-12-28,DIS,LONG,rs_leader,135.3,131.3291,143.2419,2.0,3.945,BULL,Communication services,1.1
+2026-12-28,SPOT,LONG,rs_leader,619.51,592.7526,673.0248,2.0,3.798,BULL,Communication services,1.1
+2026-12-28,AMT,LONG,rs_leader,204.34,198.7636,215.4927,2.0,3.587,BULL,Real estate,1.1
+2026-12-28,PANW,LONG,rs_leader,500.11,467.9471,564.4358,2.0,3.403,BULL,Software / AI apps,1.1
+2026-12-28,CSCO,LONG,rs_leader,132.2,125.825,144.9501,2.0,3.323,BULL,Technology,1.1
+2026-12-28,UPS,LONG,rs_leader,115.39,111.9055,122.3589,2.0,3.272,BULL,Industrials,1.1
+2026-12-28,REGN,LONG,rs_leader,1040.0,1004.2764,1111.4472,2.0,3.002,BULL,Biotech,1.1
+2026-12-28,V,LONG,rs_leader,447.08,436.0889,469.0622,2.0,2.974,BULL,Financials,1.1
+2026-12-28,MA,LONG,rs_leader,682.01,664.4168,717.1964,2.0,2.95,BULL,Financials,1.1
+2026-12-28,BIIB,LONG,rs_leader,303.62,290.8502,329.1596,2.0,2.902,BULL,Biotech,1.1
+2026-12-28,PG,LONG,rs_leader,175.35,171.6012,182.8476,2.0,2.897,BULL,Consumer staples,1.1
